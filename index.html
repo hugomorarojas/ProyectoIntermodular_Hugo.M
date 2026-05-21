@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Proyecto Intermodular - 1º SMR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <span class="badge">TRABAJO FINAL - 1º SMR</span>
+            <h1>Montaje de la red en una oficina</h1>
+            <p class="subtitle">Mi propuesta práctica basada en una empresa real: HMR Consulting</p>
+            <div class="meta-info">
+                <span class="meta-item"><strong>Alumno:</strong> Hugo Mora Rojas</span>
+                <span class="meta-item"><strong>Curso:</strong> 1º de SMR</span>
+                <span class="meta-item"><strong>Fecha:</strong> Mayo 2026</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="#introduccion" class="nav-link">¿De que va mi proyecto?</a>
+            <a href="#modulos" class="nav-link">Lo que he aprendido</a>
+            <a href="#desarrollo" class="nav-link">Explicación Técnica</a>
+        </div>
+    </nav>
+
+    <main class="content-wrapper">
+
+        <section id="introduccion" class="content-section">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2>¿De que va mi proyecto y qué temática he elegido?</h2>
+            </div>
+            <div class="card bg-light">
+                <p>Para este trabajo final he decidido diseñar desde cero toda la infraestructura informática de una oficina real. La empresa se llama <strong>HMR Consulting</strong> y es una pequeña gestoría técnica donde trabajan 15 personas. Me ha parecido una buena idea porque en una oficina de este tamaño se necesita de todo como buenos ordenadores, una red rápida que no falle y servidores seguros para guardar datos de los clientes.</p>
+                <p>En las siguientes secciones voy a explicar paso a paso cómo he elegido los componentes de los ordenadores, cómo he configurado la red para que sea segura y qué sistemas operativos he instalado. Mi objetivo ha sido aplicar todo lo que nos han enseñado los profesores este año para dar una solución que funcione de verdad y no se pase de presupuesto.</p>
+            </div>
+            
+            <div class="grid-2-col">
+                <div class="info-box border-blue">
+                    <h3>¿Qué he querido conseguir?</h3>
+                    <p>Montar un armario rack ordenado que internet llegue bien a todos los puestos, dividir la red para que los datos privados estén protegidos y dejar los ordenadores listos para que los empleados se pongan a trabajar sin problemas.</p>
+                </div>
+                <div class="info-box border-teal">
+                    <h3>Lo que me pedía el cliente</h3>
+                    <p>Básicamente que los ordenadores vayan rápidos, que si se rompe un disco duro no se pierda la información de la empresa, que los trabajadores no se puedan descargar programas que den virus y que la instalación no cueste mucho.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="modulos" class="content-section">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2>Como he aplicado las asignaturas de 1º SMR</h2>
+            </div>
+            <p class="section-intro">Para hacer este trabajo he tenido que juntar las cosas más importantes que hemos visto en clase durante todo el curso:</p>
+            
+            <div class="modules-grid">
+                <div class="module-card">
+                    <div class="module-icon">🛠️</div>
+                    <h3>Montaje de Equipos</h3>
+                    <p>Aquí he aplicado lo de elegir las piezas de los ordenadores (procesador, RAM, almacenamiento) según el trabajo de cada empleado. También he configurado sistemas RAID en el servidor, que sirve para que si un disco se rompe los datos sigan a salvo en los otros discos.</p>
+                </div>
+
+                <div class="module-card">
+                    <div class="module-icon">💻</div>
+                    <h3>Sistemas Operativos</h3>
+                    <p>He preparado los ordenadores con arranque dual, he puesto Windows 11 Pro para la gente de oficina (papeleo y cuentas) y Linux Ubuntu para los técnicos. Además, he creado usuarios normales sin permisos de administrador para que nadie rompa nada sin querer.</p>
+                </div>
+
+                <div class="module-card">
+                    <div class="module-icon">🌐</div>
+                    <h3>Redes Locales</h3>
+                    <p>He diseñado el mapa de la red en estrella usando cable de categoría 6A que va genial para estas oficinas. Lo más importante es que he creado VLANs (subredes) para separar los ordenadores y que la red vaya segura.</p>
+                </div>
+
+                <div class="module-card">
+                    <div class="module-icon">📊</div>
+                    <h3>Aplicaciones Ofimáticas</h3>
+                    <p>He usado los procesadores de texto y las hojas de cálculo para hacer los presupuestos de lo que cuesta cada pieza, organizar la lista de ordenadores de la empresa y poder redactar toda esta documentación de forma limpia.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="desarrollo" class="content-section">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2>Los detalles técnicos de mi instalación</h2>
+            </div>
+            
+            <h3>3.1. Los ordenadores que he elegido comprar</h3>
+            <p>Para no gastar dinero a lo tonto he dividido las compras en tres tipos de ordenadores según lo que necesita cada puesto:</p>
+            <ul>
+                <li><strong>El Servidor de la oficina:</strong> Es un servidor Dell PowerEdge que va metido en el armario rack. Tiene un procesador potente, 64 GB de RAM y 3 discos configurados en RAID 5 para que la base de datos de la empresa nunca se pierda.</li>
+                <li><strong>Ordenadores para los Técnicos (5 puestos):</strong> Como usan programas más pesados, les he puesto procesadores AMD Ryzen 7, 32 GB de RAM y discos duros SSD NVMe que son rapidísimos cargando cosas.</li>
+                <li><strong>Ordenadores para Administración (10 puestos):</strong> Para mirar el correo, usar Excel y programas de gestión, con un Intel i3, 16 GB de RAM y un SSD normal van más que sobrados y ahorramos costes.</li>
+            </ul>
+
+            <h3>3.2. Mi mapa de direcciones IP</h3>
+            <p>Para organizar la red de la oficina he usado direcciones privadas de Clase C y las he repartido así para tenerlo todo controlado:</p>
+            
+            <div class="table-container">
+                <table class="tech-table">
+                    <thead>
+                        <tr>
+                            <th>Nombre de la Red</th>
+                            <th>Rango de IPs que usa</th>
+                            <th>Máscara</th>
+                            <th>Puerta de Enlace</th>
+                            <th>¿Para qué sirve?</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>VLAN 10 - Servidores</strong></td>
+                            <td>192.168.10.1 al 192.168.10.254</td>
+                            <td>255.255.255.0</td>
+                            <td>192.168.10.1</td>
+                            <td>Para los servidores, el router y los aparatos de red.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>VLAN 20 - Técnicos</strong></td>
+                            <td>192.168.20.1 al 192.168.20.254</td>
+                            <td>255.255.255.0</td>
+                            <td>192.168.20.1</td>
+                            <td>Para los ordenadores de los informáticos y desarrolladores.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>VLAN 30 - Oficina</strong></td>
+                            <td>192.168.30.1 al 192.168.30.254</td>
+                            <td>255.255.255.0</td>
+                            <td>192.168.30.1</td>
+                            <td>Para los puestos de contabilidad, secretaría y jefes.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 - Proyecto Intermodular de 1º SMR.</p>
+        <p>HMR Consulting</p>
+    </footer>
+
+</body>
+</html>
